@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Éclairez votre beauté avec notre collection de maquillage éclatant et inclusif."
+    />
+    <title>Éclat Beauté</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand" aria-label="Accueil">✨ Éclat Beauté</div>
+        <nav class="links" aria-label="Navigation principale">
+          <a href="#univers">Univers</a>
+          <a href="#iconiques">Iconiques</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="ghost" aria-label="Recherche">🔎</button>
+          <button class="btn" aria-label="Voir le panier">👜 Panier</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-inner">
+          <h1>Révélez votre éclat naturel</h1>
+          <p>
+            Des textures soyeuses, des couleurs lumineuses, une beauté sans
+            limites.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#iconiques">Découvrir les iconiques</a>
+            <a class="ghost" href="#univers">Explorer l’univers</a>
+          </div>
+        </div>
+        <div class="hero-illus">
+          <img src="img7.jpg" alt="Visuel beauté éclatante" loading="lazy" />
+        </div>
+      </section>
+
+      <section id="univers" class="section">
+        <h2>Univers</h2>
+        <div class="pills" role="list">
+          <span class="pill" role="listitem">Teints radieux</span>
+          <span class="pill" role="listitem">Regards intenses</span>
+          <span class="pill" role="listitem">Lèvres velours</span>
+          <span class="pill" role="listitem">Lumières & Glow</span>
+          <span class="pill" role="listitem">Accessoires précieux</span>
+        </div>
+      </section>
+
+      <section id="iconiques" class="section">
+        <h2>Nos Iconiques</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="img3.webp" alt="Voile de Lait" loading="lazy" />
+            <div class="meta">
+              <h3>Voile de Lait</h3>
+              <p class="price">12.00 €</p>
+              <button class="btn" aria-label="Ajouter Voile de Lait au panier">
+                Ajouter
+              </button>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              src="img4.webp"
+              alt="Liner Précision"
+              loading="lazy"
+            />
+            <div class="meta">
+              <h3>Liner Précision</h3>
+              <p class="price">10.00 €</p>
+              <button
+                class="btn"
+                aria-label="Ajouter Liner Précision au panier"
+              >
+                Ajouter
+              </button>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              src="img5.jpg"
+              alt="Blush Rosée"
+              loading="lazy"
+            />
+            <div class="meta">
+              <h3>Blush Rosée</h3>
+              <p class="price">28.00 €</p>
+              <button class="btn" aria-label="Ajouter Blush Rosée au panier">
+                Ajouter
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <h3>Recevez l’inspiration beauté</h3>
+        <form>
+          <label for="newsletter-email" class="visually-hidden"
+            >Votre email</label
+          >
+          <input
+            type="email"
+            id="newsletter-email"
+            placeholder="Votre email"
+            required
+          />
+          <button class="btn">S’abonner</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Éclat Beauté – Sublimez chaque instant</p>
+    </footer>
+  </body>
+</html>
